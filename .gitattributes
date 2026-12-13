@@ -10,6 +10,8 @@
 /phpstan.neon      export-ignore
 /rector.php        export-ignore
 /.php-cs-fixer.dist.php export-ignore
+/.php-cs-fixer.cache export-ignore
+/.cursor           export-ignore
 /CHANGELOG.md      export-ignore
 /CONTRIBUTING.md   export-ignore
 /SECURITY.md       export-ignore
