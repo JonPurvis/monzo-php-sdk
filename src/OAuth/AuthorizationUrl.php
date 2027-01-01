@@ -6,7 +6,7 @@ namespace JonPurvis\Monzo\OAuth;
 
 final class AuthorizationUrl
 {
-    public const BASE = 'https://auth.monzo.com/';
+    public const string BASE = 'https://auth.monzo.com/';
 
     public static function make(
         string $clientId,
