@@ -17,7 +17,7 @@
         "oauth"
     ],
     "require": {
-        "php": "^8.2",
+        "php": "^8.3",
         "saloonphp/pagination-plugin": "^2.0",
         "saloonphp/saloon": "^4"
     },

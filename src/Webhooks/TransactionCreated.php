@@ -13,7 +13,7 @@ use InvalidArgumentException;
  */
 final readonly class TransactionCreated
 {
-    public const TYPE = 'transaction.created';
+    public const string TYPE = 'transaction.created';
 
     /**
      * @param  array<string, mixed>  $data

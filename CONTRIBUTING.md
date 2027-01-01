@@ -12,7 +12,7 @@ Please review these guidelines before submitting any pull requests.
 
 ## Guidelines
 
-- PHP 8.2+ and PHPUnit.
+- PHP 8.3+ and PHPUnit.
 - Map new endpoints to dedicated Saloon request classes under `src/Requests/`.
 - Add or update MockClient fixtures under `tests/Fixtures/Saloon/` from official API docs or recorded responses — do not invent payloads.
 - Please ensure the coding style by running `composer lint`.

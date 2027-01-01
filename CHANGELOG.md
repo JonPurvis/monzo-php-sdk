@@ -16,6 +16,10 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 - Failed requests throw `MonzoRequestException` through Saloon's `getRequestException()` hook.
 - `TransactionCreated` reads the documented `transaction.created` webhook payload.
 
+### Changed
+
+- PHP 8.3 is now the minimum supported version.
+
 ### Fixed
 
 - Attachment file upload uses POST, matching the Monzo docs.
